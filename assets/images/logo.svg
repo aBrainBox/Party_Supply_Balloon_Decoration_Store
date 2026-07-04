@@ -1,57 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 50" width="180" height="50">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 52" width="210" height="52">
   <defs>
-    <linearGradient id="popPink" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FF75A9" />
-      <stop offset="100%" stop-color="#FF4D8D" />
+    <!-- Primary pink-to-purple gradient -->
+    <linearGradient id="lgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4D8D"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
     </linearGradient>
-    <linearGradient id="popPurple" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#A78BFA" />
-      <stop offset="100%" stop-color="#7C3AED" />
+    <!-- Yellow accent -->
+    <linearGradient id="lgYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#FF9F43"/>
     </linearGradient>
-    <linearGradient id="popYellow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FCD34D" />
-      <stop offset="100%" stop-color="#FFD166" />
-    </linearGradient>
+    <!-- Soft glow filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
-  <!-- Logo Icon Group -->
-  <g transform="translate(3, 4)">
-    <!-- Balloons string paths -->
-    <path d="M 14 21 Q 12 30, 15 36" stroke="#9CA3AF" stroke-width="0.8" fill="none" />
-    <path d="M 24 19 Q 26 28, 23 34" stroke="#9CA3AF" stroke-width="0.8" fill="none" />
-    <path d="M 19 25 Q 18 31, 20 38" stroke="#9CA3AF" stroke-width="0.8" fill="none" />
-    
-    <!-- Balloon 1 (Purple) -->
-    <circle cx="14" cy="14" r="7" fill="url(#popPurple)" />
-    <polygon points="14,21 12,23 16,23" fill="#7C3AED" />
-    <!-- Highlight -->
-    <ellipse cx="12" cy="11" rx="2" ry="1" fill="#FFF" opacity="0.3" transform="rotate(-30 12 11)" />
 
-    <!-- Balloon 2 (Pink) -->
-    <circle cx="24" cy="12" r="7.5" fill="url(#popPink)" />
-    <polygon points="24,19 22,21 26,21" fill="#FF4D8D" />
-    <!-- Highlight -->
-    <ellipse cx="22" cy="9" rx="2" ry="1" fill="#FFF" opacity="0.3" transform="rotate(-30 22 9)" />
+  <!-- ══ ICON: Stylised balloon cluster ══ -->
+  <g transform="translate(4, 3)" filter="url(#glow)">
 
-    <!-- Balloon 3 (Blue) -->
-    <circle cx="19" cy="18" r="6.5" fill="#38BDF8" opacity="0.95" />
-    <polygon points="19,24 17,26 21,26" fill="#0284C7" />
+    <!-- Balloon A (purple, back-left) -->
+    <ellipse cx="12" cy="13" rx="6" ry="7.5" fill="#7C3AED" opacity="0.85"/>
+    <polygon points="12,20.5 10.5,23 13.5,23" fill="#6D28D9"/>
     <!-- Highlight -->
-    <ellipse cx="17.5" cy="15.5" rx="1.8" ry="0.9" fill="#FFF" opacity="0.4" transform="rotate(-30 17.5 15.5)" />
+    <ellipse cx="10" cy="9.5" rx="1.6" ry="0.9" fill="#fff" opacity="0.35" transform="rotate(-25 10 9.5)"/>
+    <!-- String -->
+    <path d="M12 23 Q10 30 13 36" stroke="#9CA3AF" stroke-width="0.7" fill="none" stroke-linecap="round"/>
 
-    <!-- Party Hat -->
-    <g transform="translate(8, 0)">
-      <polygon points="22,33 32,33 27,20" fill="url(#popYellow)" stroke="#FF4D8D" stroke-width="0.5" />
-      <circle cx="27" cy="19" r="1.5" fill="#FF4D8D" />
-      <!-- Swirl on hat -->
-      <path d="M 24 30 Q 27 27, 30 30" stroke="#7C3AED" stroke-width="0.8" fill="none" />
+    <!-- Balloon B (pink, back-right) -->
+    <ellipse cx="25" cy="11" rx="6.5" ry="8" fill="#FF4D8D" opacity="0.9"/>
+    <polygon points="25,19 23.5,21.5 26.5,21.5" fill="#E8336D"/>
+    <!-- Highlight -->
+    <ellipse cx="23" cy="7.5" rx="1.8" ry="1" fill="#fff" opacity="0.35" transform="rotate(-25 23 7.5)"/>
+    <!-- String -->
+    <path d="M25 21.5 Q27 29 24 36" stroke="#9CA3AF" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+
+    <!-- Balloon C (yellow, centre-front) -->
+    <ellipse cx="18.5" cy="18" rx="7" ry="8.5" fill="url(#lgYellow)"/>
+    <polygon points="18.5,26.5 16.5,29 20.5,29" fill="#FF9F43"/>
+    <!-- Highlight -->
+    <ellipse cx="16" cy="13.5" rx="2" ry="1.1" fill="#fff" opacity="0.4" transform="rotate(-25 16 13.5)"/>
+    <!-- String -->
+    <path d="M18.5 29 Q18 33 19 37" stroke="#9CA3AF" stroke-width="0.7" fill="none" stroke-linecap="round"/>
+
+    <!-- Knot dots at string base -->
+    <circle cx="13"  cy="36.5" r="0.9" fill="#9CA3AF" opacity="0.7"/>
+    <circle cx="24"  cy="36.5" r="0.9" fill="#9CA3AF" opacity="0.7"/>
+    <circle cx="19"  cy="37.2" r="0.9" fill="#9CA3AF" opacity="0.7"/>
+
+    <!-- Tiny star sparkle top-right of cluster -->
+    <g transform="translate(28.5, 2)" opacity="0.9">
+      <path d="M0,-3 L0.7,-0.7 L3,0 L0.7,0.7 L0,3 L-0.7,0.7 L-3,0 L-0.7,-0.7 Z" fill="url(#lgYellow)" transform="scale(0.7)"/>
     </g>
-
-    <!-- Ribbon Element -->
-    <path d="M 8 32 Q 13 35, 18 32 T 28 34" stroke="#FFD166" stroke-width="1.2" fill="none" stroke-linecap="round" />
-    <path d="M 6 35 Q 12 32, 20 36" stroke="#FF4D8D" stroke-width="0.8" fill="none" stroke-linecap="round" />
   </g>
-  
-  <!-- Text Elements (Color will be adjusted via CSS in light/dark theme using fill="currentColor" or explicit theme colors) -->
-  <text x="44" y="24" font-family="'Poppins', sans-serif" font-weight="600" font-size="14" fill="#FF4D8D" class="logo-text-primary">PartyPop</text>
-  <text x="44" y="38" font-family="'Poppins', sans-serif" font-weight="500" font-size="9.5" fill="#7C3AED" letter-spacing="0.8" class="logo-text-secondary">CELEBRATIONS</text>
+
+  <!-- ══ WORDMARK ══ -->
+  <!-- "PartyPop" -->
+  <text x="48" y="25"
+        font-family="'Poppins', 'Segoe UI', sans-serif"
+        font-weight="700"
+        font-size="17"
+        letter-spacing="0.3"
+        fill="url(#lgMain)"
+        class="logo-text-primary">PartyPop</text>
+
+  <!-- "CELEBRATIONS" tagline -->
+  <text x="49" y="38"
+        font-family="'Poppins', 'Segoe UI', sans-serif"
+        font-weight="500"
+        font-size="8.5"
+        letter-spacing="2.5"
+        fill="#7C3AED"
+        opacity="0.75"
+        class="logo-text-secondary">CELEBRATIONS</text>
+
+  <!-- Thin gradient accent underline beneath tagline -->
+  <rect x="49" y="41" width="82" height="1.5" rx="1" fill="url(#lgMain)" opacity="0.45"/>
 </svg>

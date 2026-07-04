@@ -44,24 +44,27 @@
                     <li class="nav-item"><a class="nav-link active" href="blog.html" aria-current="page">Blog</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
                 </ul>
-                <div class="d-flex align-items-center ms-lg-4-logical mt-3 mt-lg-0">
-                    <a href="login.html" class="btn btn-primary-pop me-3-logical btn-sm">Login</a>
-                    <div class="form-check form-switch me-3-logical">
-                        <input class="form-check-input" type="checkbox" id="rtl-toggle">
-                        <label class="form-check-label small" for="rtl-toggle">RTL</label>
+                <div class="d-flex align-items-center gap-3 ms-lg-4-logical mt-3 mt-lg-0">
+                    <!-- Mode & RTL grouped -->
+                    <div class="d-flex align-items-center gap-2 nav-controls-group">
+                        <div class="form-check form-switch mb-0">
+                            <input class="form-check-input" type="checkbox" id="theme-toggle">
+                            <label class="form-check-label small" for="theme-toggle"><i class="bi bi-moon-stars"></i></label>
+                        </div>
+                        <div class="form-check form-switch mb-0">
+                            <input class="form-check-input" type="checkbox" id="rtl-toggle">
+                            <label class="form-check-label small" for="rtl-toggle">RTL</label>
+                        </div>
                     </div>
-                    <div class="form-check form-switch">
-                        <input class="form-check-input" type="checkbox" id="theme-toggle">
-                        <label class="form-check-label small" for="theme-toggle"><i
-                                class="bi bi-moon-stars"></i></label>
-                    </div>
+                    <!-- Login at end -->
+                    <a href="login.html" class="btn btn-primary-pop btn-sm">Login</a>
                 </div>
             </div>
         </div>
     </nav>
 
     <!-- 🎈 PREMIUM HERO SECTION -->
-    <header class="hero-section inner-hero overflow-hidden">
+    <header class="hero-section inner-hero hero-blog overflow-hidden">
         <div class="floating-balloons-container hero-balloons"></div>
         <div class="gradient-blob blob-1"></div>
         <div class="gradient-blob blob-2"></div>

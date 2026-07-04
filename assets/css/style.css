@@ -243,6 +243,19 @@ footer .navbar-brand img {
     width: auto;
 }
 
+/* 🎛️ GROUPED CONTROLS (Mode + RTL) */
+.nav-controls-group {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 50px;
+    padding: 5px 12px;
+    gap: 10px !important;
+}
+
+.nav-controls-group .form-check {
+    margin-bottom: 0;
+}
+
 
 .nav-link {
     color: var(--theme-text) !important;
@@ -387,11 +400,58 @@ body[data-theme="dark"] .nav-puppet .navbar-toggler-icon {
     display: flex;
     align-items: center;
     background-color: var(--theme-bg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Semi-transparent dark overlay for high contrast in dark mode */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(17, 24, 39, 0.72) 0%, rgba(17, 24, 39, 0.88) 100%);
+    z-index: 1;
+    transition: background 0.5s ease-in-out;
+}
+
+/* Semi-transparent light overlay for high contrast in light mode */
+body[data-theme="light"] .hero-section::before {
+    background: linear-gradient(180deg, rgba(255, 249, 251, 0.82) 0%, rgba(255, 249, 251, 0.94) 100%);
+}
+
+/* Page-specific Hero Background Images */
+.hero-index {
+    background-image: url('https://cdn.shopify.com/s/files/1/0015/6093/6484/files/Balloon_decor_blog.png?v=1773598754');
+}
+
+.hero-home-2 {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyj5NNUv4u98t38LiDs4qeNgwg9MpnzWfa9DjcXMAf2MMNInBNU3ABdvg&s=10');
+}
+
+.hero-about {
+    background-image: url('https://t4.ftcdn.net/jpg/08/90/01/63/360_F_890016372_nfrdfJNCwefUTDyAonBzhUy5VLOCPqxl.jpg');
+}
+
+.hero-services {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROeciwhtseQVn4itvAa3GydJ-tXX_heq5NyV-5it6UJ0SLEPWSpsURgqw&s=10');
+}
+
+.hero-packages {
+    background-image: url('https://img.magnific.com/premium-photo/pink-balloons-pink-bubbles-beautiful-birthday-texture-wall-decor-party-decorated-wall-holiday-cells-microscope-macrocell-division-decorated-brick-wall-with-balloons_149112-61.jpg?semt=ais_hybrid&w=740&q=80');
+}
+
+.hero-blog {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkARZnLeGyebTL3DE3-6Xoyxh41mBdC6ijeyDjrmAF8hInWI9qRvBDCn4&s=10');
+}
+
+.hero-contact {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPHKCVgzSdsBzyNLG-UhDB63nUB712_fGdpHcb5AzFc0DNu_ZskVmFNoE&s=10');
 }
 
 .hero-content {
     position: relative;
-    z-index: 10;
+    z-index: 3;
 }
 
 /* ✨ SECTION SPACING SYSTEM */
@@ -837,6 +897,14 @@ body[data-theme="light"] .form-control-puppet:focus {
     background: rgba(255, 77, 141, 0.05);
 }
 
+.accordion-button-puppet .bi-chevron-down {
+    transition: transform 0.3s ease;
+}
+
+.accordion-button-puppet:not(.collapsed) .bi-chevron-down {
+    transform: rotate(180deg);
+}
+
 .accordion-body-puppet {
     padding: 1.5rem;
     border-top: 1px solid var(--glass-border);
@@ -969,6 +1037,12 @@ footer {
 body[data-theme="light"] footer {
     background-color: #111827;
     color: #FFF9FB;
+}
+
+footer .text-muted,
+footer a.text-muted,
+footer p.text-muted {
+    color: rgba(255, 255, 255, 0.6) !important;
 }
 
 footer .logo-text-primary {
@@ -1351,6 +1425,72 @@ body[data-theme="light"] .cta-theme-section .btn-outline-light:hover {
         margin-top: 0;
         margin-bottom: 0.2rem;
     }
+}
+
+/* ============================================
+   🎪 SERVICES PAGE — SERVICE CARDS WITH IMAGES
+============================================ */
+.svc-card {
+    padding: 0 !important;
+    overflow: hidden;
+    align-items: stretch !important;
+}
+
+/* Image banner at the top of each card */
+.svc-card-img {
+    position: relative;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    flex-shrink: 0;
+    transition: transform 0.6s var(--ease-float);
+    overflow: hidden;
+}
+
+.svc-card:hover .svc-card-img {
+    transform: scale(1.04);
+}
+
+/* Dark gradient overlay so icon is readable */
+.svc-card-img-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(17, 24, 39, 0.35) 0%,
+        rgba(124, 58, 237, 0.55) 100%
+    );
+    transition: opacity 0.4s ease;
+}
+
+.svc-card:hover .svc-card-img-overlay {
+    opacity: 0.8;
+}
+
+/* Centred icon badge on the image */
+.svc-card-icon {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.6rem;
+    color: #fff;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.4s var(--ease-pop);
+}
+
+.svc-card:hover .svc-card-icon {
+    transform: scale(1.15);
+}
+
+/* Text content below the image */
+.svc-card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    text-align: center;
 }
 
 /* ============================================

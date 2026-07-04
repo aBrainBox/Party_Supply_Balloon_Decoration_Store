@@ -42,23 +42,27 @@
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                     <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact Us</a></li>
                 </ul>
-                <div class="d-flex align-items-center ms-lg-4-logical mt-3 mt-lg-0">
-                    <a href="login.html" class="btn btn-primary-pop me-3-logical btn-sm">Login</a>
-                    <div class="form-check form-switch me-3-logical">
-                        <input class="form-check-input" type="checkbox" id="rtl-toggle">
-                        <label class="form-check-label small" for="rtl-toggle">RTL</label>
+                <div class="d-flex align-items-center gap-3 ms-lg-4-logical mt-3 mt-lg-0">
+                    <!-- Mode & RTL grouped -->
+                    <div class="d-flex align-items-center gap-2 nav-controls-group">
+                        <div class="form-check form-switch mb-0">
+                            <input class="form-check-input" type="checkbox" id="theme-toggle">
+                            <label class="form-check-label small" for="theme-toggle"><i class="bi bi-moon-stars"></i></label>
+                        </div>
+                        <div class="form-check form-switch mb-0">
+                            <input class="form-check-input" type="checkbox" id="rtl-toggle">
+                            <label class="form-check-label small" for="rtl-toggle">RTL</label>
+                        </div>
                     </div>
-                    <div class="form-check form-switch">
-                        <input class="form-check-input" type="checkbox" id="theme-toggle">
-                        <label class="form-check-label small" for="theme-toggle"><i class="bi bi-moon-stars"></i></label>
-                    </div>
+                    <!-- Login at end -->
+                    <a href="login.html" class="btn btn-primary-pop btn-sm">Login</a>
                 </div>
             </div>
         </div>
     </nav>
 
     <!-- 🎈 HERO SECTION -->
-    <header class="hero-section inner-hero overflow-hidden">
+    <header class="hero-section inner-hero hero-contact overflow-hidden">
         <div class="floating-balloons-container hero-balloons"></div>
         <div class="gradient-blob blob-1"></div>
         <div class="gradient-blob blob-2"></div>
@@ -164,6 +168,100 @@
                                 </div>
                             </div>
                         </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 💡 SECTION: FAQ -->
+    <section class="py-section bg-glass">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <span class="text-primary fw-semibold text-uppercase tracking-wider d-block mb-2">Have Questions?</span>
+                <h2 class="mb-3">Frequently Asked <span class="text-warning">Questions</span></h2>
+                <p class="text-muted max-width-600 mx-auto">Get answers to the most common queries about our premium balloon decorations, custom themes, setups, and policies.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="accordion" id="faqAccordion">
+                        
+                        <!-- FAQ 1 -->
+                        <div class="accordion-item accordion-item-puppet">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-puppet collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                                    How far in advance should I book my event decoration?
+                                    <i class="bi bi-chevron-down ms-auto-logical small"></i>
+                                </button>
+                            </h2>
+                            <div id="faqCollapse1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body accordion-body-puppet">
+                                    We recommend booking at least 2 to 4 weeks in advance, especially for weekend events during peak seasons (spring and summer), to ensure availability of your preferred theme and slot.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 2 -->
+                        <div class="accordion-item accordion-item-puppet">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-puppet collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                    Can you customize the balloon colors to match my brand or theme?
+                                    <i class="bi bi-chevron-down ms-auto-logical small"></i>
+                                </button>
+                            </h2>
+                            <div id="faqCollapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body accordion-body-puppet">
+                                    Absolutely! We specialize in custom color matching and double-stuffing techniques to create bespoke color palettes that align perfectly with your brand identity or event theme.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 3 -->
+                        <div class="accordion-item accordion-item-puppet">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-puppet collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                    Do you handle the setup and teardown at the venue?
+                                    <i class="bi bi-chevron-down ms-auto-logical small"></i>
+                                </button>
+                            </h2>
+                            <div id="faqCollapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body accordion-body-puppet">
+                                    Yes, we handle everything! Our professional team will deliver, inflate, structure, and position all decorations at your venue. We also offer optional eco-friendly teardown and cleanup services post-event.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 4 -->
+                        <div class="accordion-item accordion-item-puppet">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-puppet collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                    What is your deposit and cancellation policy?
+                                    <i class="bi bi-chevron-down ms-auto-logical small"></i>
+                                </button>
+                            </h2>
+                            <div id="faqCollapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body accordion-body-puppet">
+                                    A 30% non-refundable deposit is required to secure your date. The remaining balance is due 7 days before the event. Cancellations made more than 14 days prior to the event can apply their deposit to a future date.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 5 -->
+                        <div class="accordion-item accordion-item-puppet">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button accordion-button-puppet collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                                    What happens if I have an outdoor event and it rains?
+                                    <i class="bi bi-chevron-down ms-auto-logical small"></i>
+                                </button>
+                            </h2>
+                            <div id="faqCollapse5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body accordion-body-puppet">
+                                    For outdoor installations, we monitor weather forecasts closely. In case of severe weather or rain, we will work with you to move the decorations indoors or use heavier, weather-resistant structural frames where possible.
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </div>

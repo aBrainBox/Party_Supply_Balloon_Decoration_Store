@@ -42,23 +42,27 @@
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
                 </ul>
-                <div class="d-flex align-items-center ms-lg-4-logical mt-3 mt-lg-0">
-                    <a href="login.html" class="btn btn-primary-pop me-3-logical btn-sm">Login</a>
-                    <div class="form-check form-switch me-3-logical">
-                        <input class="form-check-input" type="checkbox" id="rtl-toggle">
-                        <label class="form-check-label small" for="rtl-toggle">RTL</label>
+                <div class="d-flex align-items-center gap-3 ms-lg-4-logical mt-3 mt-lg-0">
+                    <!-- Mode & RTL grouped -->
+                    <div class="d-flex align-items-center gap-2 nav-controls-group">
+                        <div class="form-check form-switch mb-0">
+                            <input class="form-check-input" type="checkbox" id="theme-toggle">
+                            <label class="form-check-label small" for="theme-toggle"><i class="bi bi-moon-stars"></i></label>
+                        </div>
+                        <div class="form-check form-switch mb-0">
+                            <input class="form-check-input" type="checkbox" id="rtl-toggle">
+                            <label class="form-check-label small" for="rtl-toggle">RTL</label>
+                        </div>
                     </div>
-                    <div class="form-check form-switch">
-                        <input class="form-check-input" type="checkbox" id="theme-toggle">
-                        <label class="form-check-label small" for="theme-toggle"><i class="bi bi-moon-stars"></i></label>
-                    </div>
+                    <!-- Login at end -->
+                    <a href="login.html" class="btn btn-primary-pop btn-sm">Login</a>
                 </div>
             </div>
         </div>
     </nav>
 
     <!-- 🎈 HERO SECTION -->
-    <header class="hero-section inner-hero overflow-hidden">
+    <header class="hero-section inner-hero hero-services overflow-hidden">
         <div class="floating-balloons-container hero-balloons"></div>
         <div class="gradient-blob blob-1"></div>
         <div class="gradient-blob blob-2"></div>
@@ -75,92 +79,138 @@
         <div class="container">
             <div class="row g-4 justify-content-center">
                 <!-- Service 1 -->
+                <!-- Service 1: Balloon Arches -->
                 <div class="col-md-6 col-lg-4 reveal">
-                    <div class="anti-gravity-card text-center d-flex flex-column align-items-center">
-                        <div class="fs-1 text-primary mb-3"><i class="bi bi-gift-fill"></i></div>
-                        <h3 class="h4 mb-3">Balloon Arches</h3>
-                        <p class="text-muted small">Elegant organic curves, spiral loops, half-arches, and standard structural entrance arches for photo booths and welcome zones.</p>
-                        <a href="contact.html?service=arches" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                    <div class="anti-gravity-card svc-card d-flex flex-column">
+                        <div class="svc-card-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5Xdybpr9oEDGAQL1kP6-MN0H6u-fOFZUlFebGdJ_VTm7s1795m-u0H-I&s=10')">
+                            <div class="svc-card-img-overlay"></div>
+                            <div class="svc-card-icon"><i class="bi bi-gift-fill"></i></div>
+                        </div>
+                        <div class="svc-card-body">
+                            <h3 class="h5 mb-2">Balloon Arches</h3>
+                            <p class="text-muted small mb-4">Elegant organic curves, spiral loops, half-arches, and standard structural entrance arches for photo booths and welcome zones.</p>
+                            <a href="contact.html?service=arches" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Service 2 -->
+                <!-- Service 2: Balloon Backdrops -->
                 <div class="col-md-6 col-lg-4 reveal" style="transition-delay: 0.1s;">
-                    <div class="anti-gravity-card text-center d-flex flex-column align-items-center">
-                        <div class="fs-1 text-primary mb-3"><i class="bi bi-window-sidebar"></i></div>
-                        <h3 class="h4 mb-3">Balloon Backdrops</h3>
-                        <p class="text-muted small">Shimmering circle panels, sequin frames, organic grass walls, and custom-themed print boards adorned with luxury balloons.</p>
-                        <a href="contact.html?service=backdrops" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                    <div class="anti-gravity-card svc-card d-flex flex-column">
+                        <div class="svc-card-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3R0TAnrrkQI0wVs2U-G-2YLKZWPJOkh46GYXxLeBMo2QjG3W5cAA7wOyZ&s=10')">
+                            <div class="svc-card-img-overlay"></div>
+                            <div class="svc-card-icon"><i class="bi bi-window-sidebar"></i></div>
+                        </div>
+                        <div class="svc-card-body">
+                            <h3 class="h5 mb-2">Balloon Backdrops</h3>
+                            <p class="text-muted small mb-4">Shimmering circle panels, sequin frames, organic grass walls, and custom-themed print boards adorned with luxury balloons.</p>
+                            <a href="contact.html?service=backdrops" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Service 3 -->
+                <!-- Service 3: Stage Decorations -->
                 <div class="col-md-6 col-lg-4 reveal" style="transition-delay: 0.2s;">
-                    <div class="anti-gravity-card text-center d-flex flex-column align-items-center">
-                        <div class="fs-1 text-primary mb-3"><i class="bi bi-stars"></i></div>
-                        <h3 class="h4 mb-3">Stage Decorations</h3>
-                        <p class="text-muted small">Grand event staging, royal theme sofas, fairy lights, custom drapery, led signage, and floral arrangements matching your palette.</p>
-                        <a href="contact.html?service=staging" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                    <div class="anti-gravity-card svc-card d-flex flex-column">
+                        <div class="svc-card-img" style="background-image:url('https://www.wedgewoodweddings.com/hubfs/3.0%20Feature%20Images%201000%20x%20500%20px/Blog/Stunning%20On-Trend%20Cakes.png')">
+                            <div class="svc-card-img-overlay"></div>
+                            <div class="svc-card-icon"><i class="bi bi-stars"></i></div>
+                        </div>
+                        <div class="svc-card-body">
+                            <h3 class="h5 mb-2">Stage Decorations</h3>
+                            <p class="text-muted small mb-4">Grand event staging, royal theme sofas, fairy lights, custom drapery, led signage, and floral arrangements matching your palette.</p>
+                            <a href="contact.html?service=staging" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Service 4 -->
+                <!-- Service 4: Table Styling -->
                 <div class="col-md-6 col-lg-4 reveal">
-                    <div class="anti-gravity-card text-center d-flex flex-column align-items-center">
-                        <div class="fs-1 text-primary mb-3"><i class="bi bi-cup-straw"></i></div>
-                        <h3 class="h4 mb-3">Table Styling</h3>
-                        <p class="text-muted small">Cake cutting tables, elegant cylinder plinths, customized guest table centerpieces, table runners, and dinner candle setups.</p>
-                        <a href="contact.html?service=tables" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                    <div class="anti-gravity-card svc-card d-flex flex-column">
+                        <div class="svc-card-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlcEqc02TedIcho_45-0QyWCAF_40PzlFFQlAN_pJt_ZlBR81VQADBXzCj&s=10')">
+                            <div class="svc-card-img-overlay"></div>
+                            <div class="svc-card-icon"><i class="bi bi-cup-straw"></i></div>
+                        </div>
+                        <div class="svc-card-body">
+                            <h3 class="h5 mb-2">Table Styling</h3>
+                            <p class="text-muted small mb-4">Cake cutting tables, elegant cylinder plinths, customized guest table centerpieces, table runners, and dinner candle setups.</p>
+                            <a href="contact.html?service=tables" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Service 5 -->
+                <!-- Service 5: Entrance Decorations -->
                 <div class="col-md-6 col-lg-4 reveal" style="transition-delay: 0.1s;">
-                    <div class="anti-gravity-card text-center d-flex flex-column align-items-center">
-                        <div class="fs-1 text-primary mb-3"><i class="bi bi-door-open-fill"></i></div>
-                        <h3 class="h4 mb-3">Entrance Decorations</h3>
-                        <p class="text-muted small">Custom easel welcome signs, corporate banner stands, pillar balloon columns, red carpet layouts, and thematic entrance structures.</p>
-                        <a href="contact.html?service=entrance" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                    <div class="anti-gravity-card svc-card d-flex flex-column">
+                        <div class="svc-card-img" style="background-image:url('https://m.media-amazon.com/images/I/71N58SrXRkL.jpg')">
+                            <div class="svc-card-img-overlay"></div>
+                            <div class="svc-card-icon"><i class="bi bi-door-open-fill"></i></div>
+                        </div>
+                        <div class="svc-card-body">
+                            <h3 class="h5 mb-2">Entrance Decorations</h3>
+                            <p class="text-muted small mb-4">Custom easel welcome signs, corporate banner stands, pillar balloon columns, red carpet layouts, and thematic entrance structures.</p>
+                            <a href="contact.html?service=entrance" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Service 6 -->
+                <!-- Service 6: Party Supply Packages -->
                 <div class="col-md-6 col-lg-4 reveal" style="transition-delay: 0.2s;">
-                    <div class="anti-gravity-card text-center d-flex flex-column align-items-center">
-                        <div class="fs-1 text-primary mb-3"><i class="bi bi-box-seam-fill"></i></div>
-                        <h3 class="h4 mb-3">Party Supply Packages</h3>
-                        <p class="text-muted small">Wholesale custom party supplies including plates, napkins, blowers, custom hats, goodie bags, and confetti poppers.</p>
-                        <a href="contact.html?service=supplies" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                    <div class="anti-gravity-card svc-card d-flex flex-column">
+                        <div class="svc-card-img" style="background-image:url('https://images.unsplash.com/photo-1602631985686-1bb0e6a8696e?auto=format&fit=crop&w=600&q=80')">
+                            <div class="svc-card-img-overlay"></div>
+                            <div class="svc-card-icon"><i class="bi bi-box-seam-fill"></i></div>
+                        </div>
+                        <div class="svc-card-body">
+                            <h3 class="h5 mb-2">Party Supply Packages</h3>
+                            <p class="text-muted small mb-4">Wholesale custom party supplies including plates, napkins, blowers, custom hats, goodie bags, and confetti poppers.</p>
+                            <a href="contact.html?service=supplies" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Service 7 -->
+                <!-- Service 7: Customized Themes -->
                 <div class="col-md-6 col-lg-4 reveal">
-                    <div class="anti-gravity-card text-center d-flex flex-column align-items-center">
-                        <div class="fs-1 text-primary mb-3"><i class="bi bi-magic"></i></div>
-                        <h3 class="h4 mb-3">Customized Themes</h3>
-                        <p class="text-muted small">Unique graphic panels, custom character cutouts (superheroes, princesses, cartoon themes), and personalized names/numbers.</p>
-                        <a href="contact.html?service=themes" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                    <div class="anti-gravity-card svc-card d-flex flex-column">
+                        <div class="svc-card-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC9okps0Bn6j1MXku_XikigfMHQ2fn4GlpghlJJgIM1phNdDUsxfJ6fOg&s=10')">
+                            <div class="svc-card-img-overlay"></div>
+                            <div class="svc-card-icon"><i class="bi bi-magic"></i></div>
+                        </div>
+                        <div class="svc-card-body">
+                            <h3 class="h5 mb-2">Customized Themes</h3>
+                            <p class="text-muted small mb-4">Unique graphic panels, custom character cutouts (superheroes, princesses, cartoon themes), and personalized names/numbers.</p>
+                            <a href="contact.html?service=themes" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Service 8 -->
+                <!-- Service 8: Corporate Event Branding -->
                 <div class="col-md-6 col-lg-4 reveal" style="transition-delay: 0.1s;">
-                    <div class="anti-gravity-card text-center d-flex flex-column align-items-center">
-                        <div class="fs-1 text-primary mb-3"><i class="bi bi-briefcase-fill"></i></div>
-                        <h3 class="h4 mb-3">Corporate Event Branding</h3>
-                        <p class="text-muted small">Grand opening layouts, ribbon-cutting setups, step-and-repeat backdrops, brand-color match balloon towers, and launches.</p>
-                        <a href="contact.html?service=corporate" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                    <div class="anti-gravity-card svc-card d-flex flex-column">
+                        <div class="svc-card-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZMDVKGcd29TjD-N6xJ_KUTpoXpUuUczEYl3hyrvZfyHPTGxUnabadZvF8&s=10')">
+                            <div class="svc-card-img-overlay"></div>
+                            <div class="svc-card-icon"><i class="bi bi-briefcase-fill"></i></div>
+                        </div>
+                        <div class="svc-card-body">
+                            <h3 class="h5 mb-2">Corporate Event Branding</h3>
+                            <p class="text-muted small mb-4">Grand opening layouts, ribbon-cutting setups, step-and-repeat backdrops, brand-color match balloon towers, and launches.</p>
+                            <a href="contact.html?service=corporate" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Service 9 -->
+                <!-- Service 9: Outdoor Installations -->
                 <div class="col-md-6 col-lg-4 reveal" style="transition-delay: 0.2s;">
-                    <div class="anti-gravity-card text-center d-flex flex-column align-items-center">
-                        <div class="fs-1 text-primary mb-3"><i class="bi bi-balloon-fill"></i></div>
-                        <h3 class="h4 mb-3">Outdoor Installations</h3>
-                        <p class="text-muted small">Heavy-weighted frames, weather-resistant balloon arches, pool floating decorations, and large-scale public venue installations.</p>
-                        <a href="contact.html?service=outdoor" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                    <div class="anti-gravity-card svc-card d-flex flex-column">
+                        <div class="svc-card-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKOHXBo5lIiJSClUyKy1jUY9gm4imVnosLyJxnkeXFtAuTYZ-BH1nSzP0&s=10')">
+                            <div class="svc-card-img-overlay"></div>
+                            <div class="svc-card-icon"><i class="bi bi-balloon-fill"></i></div>
+                        </div>
+                        <div class="svc-card-body">
+                            <h3 class="h5 mb-2">Outdoor Installations</h3>
+                            <p class="text-muted small mb-4">Heavy-weighted frames, weather-resistant balloon arches, pool floating decorations, and large-scale public venue installations.</p>
+                            <a href="contact.html?service=outdoor" class="btn btn-secondary-pop btn-sm mt-auto">Book Service</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -222,16 +272,16 @@
                 <div class="col-lg-6 reveal">
                     <div class="svc-mosaic-grid">
                         <div class="svc-mosaic-main">
-                            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=700&q=80"
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROyNPGx_Lnb1r8KkXPWf4bc7rSKzAo4hsq1tPswoFJMfkJPy92yo9D3CU&s=10"
                                  alt="Balloon arch at celebration event" class="w-100 h-100 object-fit-cover rounded-4">
                         </div>
                         <div class="svc-mosaic-side">
                             <div class="svc-mosaic-sm">
-                                <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=400&q=80"
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqicq-BQ9oO5hxktaaYVtxmqzxYfOwVT__vYeRjjinF7U6A__jsqG-48Lc&s=10"
                                      alt="Birthday cake table decor" class="w-100 h-100 object-fit-cover rounded-4">
                             </div>
                             <div class="svc-mosaic-sm">
-                                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=400&q=80"
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHOBqtvAsO0Jiyth5Oz7uDJ3KEAbc-TzNGGP6pwT622kIDuZAwhbDMEJig&s=10"
                                      alt="Wedding stage decoration" class="w-100 h-100 object-fit-cover rounded-4">
                             </div>
                         </div>
